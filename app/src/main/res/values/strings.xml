@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LeanMass</string>
+    <string name="connexion">Connexion</string>
+    <string name="inscription">Inscription</string>
+    <string name="email">Adresse email</string>
+    <string name="mot_de_passe">Mot de passe</string>
+    <string name="se_connecter">Se connecter</string>
+    <string name="s_inscrire">S\'inscrire</string>
+    <string name="calculer">Calculer mon LBM</string>
+    <string name="historique">Voir l\'historique</string>
+    <string name="deconnecter">Se déconnecter</string>
+    <string name="resultat_satisfaisant">Résultat satisfaisant</string>
+    <string name="resultat_surveiller">Résultat à surveiller</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="aucun_calcul">Aucun calcul enregistré</string>
+</resources>
